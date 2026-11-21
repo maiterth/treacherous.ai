@@ -1,0 +1,14 @@
+config.json
+players/
+*.pyc
+__pycache__/
+.venv/
+reference/dotnet_client/bin/
+reference/dotnet_client/obj/
+# run artifacts (state --dump outputs; never under players/)
+runs/
+# .NET build output
+stateview/bin/
+stateview/obj/
+stateview.Tests/bin/
+stateview.Tests/obj/
